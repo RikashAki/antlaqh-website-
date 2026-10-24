@@ -231,7 +231,7 @@
       return `
       <article class="post" data-name="${f.name}">
         <header class="post-head">
-          <div><b>${bloomy ? bTitle : dispName}</b><small>${f.handle || ""}</small></div>
+          <div><b>${bloomy ? bTitle : dispName}</b><small>${(isEn() && f.handleEn) || f.handle || ""}</small></div>
           <span class="tag">${T("cat." + f.cat, CATEGORIES[f.cat] || "")}</span>
         </header>
         ${gallery(f)}

@@ -110,7 +110,25 @@ const FAMILIES = [
     cat: "sewing",
     desc: "صنع ورسم فواصل كتب مخصوصه لأجلك بكل حب💗",
     link: "https://www.instagram.com/sa.y0rii?obrf=dWs5dmxjaWI3cXF1",
-    images: ["photos/sayori/1y.jpg", "photos/sayori/2y.jpeg", "photos/sayori/3y.jpeg", "photos/sayori/4y.jpeg", "photos/sayori/5y.jpeg","photos/sayori/6y.jpeg", "photos/sayori/7y.jpeg"],
+    images: ["photos/sayori/7y.jpeg", "photos/sayori/2y.jpeg", "photos/sayori/3y.jpeg", "photos/sayori/1y.jpg", "photos/sayori/5y.jpeg","photos/sayori/4y.jpeg", "photos/sayori/6y.jpeg"],
     tags: ["صناعة", "رسم", "فواصل كتب"]
+  },
+  {
+    name: "لمسة إبداع",
+    handle: "Creative Touch",
+    cat: "projects",
+    desc: "يقدم متجر لمسة إبداع خدمات تعليمية وتصميمية متنوعة للطالبات، تشمل تصميم العروض التقديمية، وإعداد البحوث والتقارير، وتنسيق المشاريع المدرسية، وتصميم الخرائط المفاهيمية والملخصات وأوراق العمل، وتجهيز ملفات الإنجاز بأسلوب إبداعي ومنظم، مع الاهتمام بجودة التصميم ووضوح المحتوى وتلبية احتياجات الطالبات",
+    link: "https://api.whatsapp.com/send?phone=9660559984366",
+    images: ["photos/creativetouch/1je.jpeg", "photos/creativetouch/10je.jpeg", "photos/creativetouch/3je.jpeg", "photos/creativetouch/4je.jpeg", "photos/creativetouch/5je.jpeg", "photos/creativetouch/6je.jpeg", "photos/creativetouch/7je.jpeg", "photos/creativetouch/8je.jpeg", "photos/creativetouch/9je.jpeg", "photos/creativetouch/2je.jpeg"],
+    tags: ["تصاميم", "مشاريع", "خدمات تعليمية"]
+  },
+  {
+    name: "لمسة قطيفة",
+    handle: "velvetouch.sa",
+    cat: "sewing",
+    desc: " نحوّل أفكارك لتفاصيل ناعمة وفخمة تعكس ذوقك وتخلي إبداعك يبان بشكل مختلف وجميل .",
+    link: "https://www.tiktok.com/@velvetouch.sa",
+    images: ["photos/lmsah/1lm.jpeg", "photos/lmsah/2lm.jpeg", "photos/lmsah/3lm.jpeg", "photos/lmsah/4lm.jpeg", "photos/lmsah/5lm.jpeg","photos/lmsah/6lm.jpeg", "photos/lmsah/7lm.jpeg", "photos/lmsah/8lm.jpeg", "photos/lmsah/9lm.jpeg", "photos/lmsah/10lm.jpeg"],
+    tags: ["صناعة", "خياطة", "كروشيه"]
   }
 ];
