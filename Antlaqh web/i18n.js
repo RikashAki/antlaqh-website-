@@ -97,7 +97,7 @@
     "بنك التنمية الاجتماعية": "Social Development Bank",
     "وزارة الموارد البشرية والتنمية الاجتماعية": "Ministry of Human Resources and Social Development",
     "مركز جنى للتمويل الأصغر": "Jana Microfinance Center",
-    "الهيئة العامة للمنشآت الصغيرة والمتوسطة": "Small and Medium Enterprises General Authority (Monsha'at)",
+    "الهيئة العامة للمنشآت الصغيرة والمتوسطة": "Small and Medium Enterprises General Authority (Monsha'at)", "زيارة الموقع": "Visit website",
     "تواصل معنا": "Contact Us", "هل تحتاج إلى مساعدة بخصوص الموقع؟": "Need help with the website?", "هل تحتاج إلى مساعدة بخصوص الموقع": "Need help with the website?", "جيميل": "Gmail", "راسلنا عبر البريد": "Email us", "انستغرام": "Instagram",
     "تريدين فتح متجرك الخاص؟": "Want to open your own store?", "خطوات بسيطة من الفكرة إلى أول طلب.": "Simple steps from the idea to your first order.",
     "اختاري فكرتك": "Choose your idea",

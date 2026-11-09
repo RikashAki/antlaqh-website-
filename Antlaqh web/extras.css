@@ -180,3 +180,16 @@
 /* ---- English mode: Latin font ---- */
 [lang=en] body{font-family:Poppins,Tajawal,system-ui,sans-serif;line-height:1.7}
 [lang=en] .brand-text b{letter-spacing:.01em}
+
+/* ---- Supporting organisations: link cards (Stories page) ---- */
+.supporters h2{margin-block-end:18px}
+.org-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0;line-height:1.5;text-align:start}
+.org{display:flex;flex-direction:column;justify-content:space-between;gap:14px;block-size:100%;padding:18px 20px;border-radius:18px;background:var(--soft);border:1px solid var(--edge);border-inline-start:4px solid var(--teal);color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.org:hover{transform:translateY(-3px);background:var(--mint);box-shadow:var(--sh-sm)}
+.org-name{font-weight:800;font-size:1.02rem}
+.org-visit{display:inline-flex;align-items:center;gap:6px;color:var(--teal);font-weight:700;font-size:.88rem}
+.org-go{flex:none;transition:transform .2s}
+.org:hover .org-go{transform:translate(2px,-2px)}
+[dir=rtl] .org:hover .org-go{transform:translate(-2px,-2px)}
+@media (max-width:560px){.org-list{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.org,.org-go{transition:none}}
