@@ -71,6 +71,16 @@ Contact us now!`
     name: "Velvet Touch",
     handle: "لمسة قطيفة",
     desc: `We transform your ideas into soft and luxurious details that reflect your taste and make your creativity stand out in a unique and beautiful way.`
+  },
+  "سويت كوين": {
+    name: "Sweatcoin",
+    handle: "سويت كوين",
+    desc: `We transform your ideas into soft and luxurious details that reflect your taste and make your creativity stand out in a unique and beautiful way.`
+  },
+  "": {
+    name: "",
+    handle: "",
+    desc: `(Sudanese dalkah) is a skin exfoliant made from natural ingredients.`
   }
 };
 

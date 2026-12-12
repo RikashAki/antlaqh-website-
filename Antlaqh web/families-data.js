@@ -80,8 +80,7 @@ const FAMILIES = [
     handle: "JoJo candy",
     cat: "sweets",
     desc: `فخامة تُصنع بحب.. وطعمٌ يُقدّم طازجاً كل يوم ✨🍰
-نبتكر لكم أرقى الحلويات بمكونات طازجة وفاخرة، لنتشارك معكم أسرار اللذة في كل قطعة .",
-  `,
+نبتكر لكم أرقى الحلويات بمكونات طازجة وفاخرة، لنتشارك معكم أسرار اللذة في كل قطعة .`,
     link: "https://api.whatsapp.com/send?phone=9660501823741",
     images: ["photos/jojo/1j.jpeg", "photos/jojo/2j.jpeg", "photos/jojo/3j.jpeg", "photos/jojo/4j.jpeg", "photos/jojo/5j.jpeg", "photos/jojo/6j.jpeg"],
     tags: ["اكل", "كوكيز", "حلويات"]
@@ -130,5 +129,23 @@ const FAMILIES = [
     link: "https://www.tiktok.com/@velvetouch.sa",
     images: ["photos/lmsah/1lm.jpeg", "photos/lmsah/2lm.jpeg", "photos/lmsah/3lm.jpeg", "photos/lmsah/4lm.jpeg", "photos/lmsah/5lm.jpeg","photos/lmsah/6lm.jpeg", "photos/lmsah/7lm.jpeg", "photos/lmsah/8lm.jpeg", "photos/lmsah/9lm.jpeg", "photos/lmsah/10lm.jpeg"],
     tags: ["صناعة", "خياطة", "كروشيه"]
+  },
+  {
+    name: "سويت كوين",
+    handle: "Sweatcoin",
+    cat: "sweets",
+    desc: "دفء السينابون.. وطراوة الكوكيز. عملة السعادة اليومية.",
+    link: "https://api.whatsapp.com/send?phone=9660553787447",
+    images: ["photos/sweatcoin/sw1.jpg", "photos/sweatcoin/sw2.jpg", "photos/sweatcoin/sw3.jpg", "photos/sweatcoin/sw4.jpg"],
+    tags: ["اكل", "كوكيز", "حلويات"]
+  },
+  {
+    name: "",
+    handle: "",
+    cat: "skincare",
+    desc: "(دلكة سودانية)عبارة عن مقشر بشرة من مكونات طبيعية",
+    link: "https://api.whatsapp.com/send?phone=9660578284058",
+    images: ["photos/dlkh/dl1.jpg", "photos/dlkh/dl2.jpg", "photos/dlkh/dl3.jpg", "photos/dlkh/dl4.jpg"],
+    tags: ["بشرة", "منتجات العناية بالبشرة"]
   }
 ];
