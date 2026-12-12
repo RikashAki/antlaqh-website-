@@ -134,7 +134,7 @@ const FAMILIES = [
     name: "سويت كوين",
     handle: "Sweatcoin",
     cat: "sweets",
-    desc: "دفء السينابون.. وطراوة الكوكيز. عملة السعادة اليومية.",
+    desc: "دفء السينابون... وطراوة الكوكيز. عملة السعادة اليومية.",
     link: "https://api.whatsapp.com/send?phone=9660553787447",
     images: ["photos/sweatcoin/sw1.jpg", "photos/sweatcoin/sw2.jpg", "photos/sweatcoin/sw3.jpg", "photos/sweatcoin/sw4.jpg"],
     tags: ["اكل", "كوكيز", "حلويات"]
