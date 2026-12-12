@@ -136,7 +136,7 @@ const FAMILIES = [
     cat: "sweets",
     desc: "دفء السينابون... وطراوة الكوكيز. عملة السعادة اليومية.",
     link: "https://api.whatsapp.com/send?phone=9660553787447",
-    images: ["photos/sweatcoin/sw1.jpeg", "photos/sweatcoin/sw2.jpeg", "photos/sweatcoin/sw3.jpeg", "photos/sweatcoin/sw4.jpeg"],
+    images: ["photos/Sweatcoin/sw1.jpg", "photos/Sweatcoin/sw2.jpg", "photos/Sweatcoin/sw3.jpg", "photos/Sweatcoin/sw4.jpg"],
     tags: ["اكل", "كوكيز", "حلويات"]
   },
   {
