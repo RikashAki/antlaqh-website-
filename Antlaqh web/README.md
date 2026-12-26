@@ -28,10 +28,4 @@ Created as a CS50x Final Project, Antlaqh focuses on clear presentation, localiz
 ## Running Locally
 Open `index.html` directly in a browser, or serve the folder with a local static server (for example, `python -m http.server 8000` in `Antlaqh web`) and visit `http://localhost:8000`.
 
-## Pushing Updates to CS50
-After replacing `<URL HERE>` with your demo video link:
-
-```powershell
-git add README.md
-git commit -m "Add project README and demo link"
 git push
